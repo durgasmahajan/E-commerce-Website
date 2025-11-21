@@ -1,0 +1,80 @@
+.kids-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px;
+}
+.heading {
+  font-size: 2.7rem;
+  font-weight: 600;
+  margin: 30px 0;
+  color: #bb5f7c; 
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.kids-card {
+  width: 16rem; 
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  /* overflow: hidden; */
+  text-align: center; 
+  background: white;
+  transition: box-shadow 0.3s ease;
+}
+
+.kids-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.image-wrapper {
+  height: 180px;
+  width: 100%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9f9f9;
+  overflow: hidden;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+
+.kids-card:hover .image-wrapper img {
+  transform: scale(1.05);
+}
+
+.card-title {
+  font-size: 0.10rem;
+  font-weight: 500;
+  margin: 0.75rem 0 0.3rem;
+ 
+}
+
+.card-text {
+   font-size: 0.85rem;
+  color: #e91e63;
+  font-weight: bold;
+}
+
+
+
+@media (max-width: 992px) {
+  .kids-card {
+    width: 45vw;
+  }
+}
+
+@media (max-width: 576px) {
+  .kids-card {
+    width: 90vw;
+  }
+}

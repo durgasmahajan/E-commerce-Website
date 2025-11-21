@@ -1,0 +1,38 @@
+.poster {
+  position: relative;
+  width: fit-content;
+  display: inline-block;
+  margin-left: 30px;
+}
+
+.main-poster {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.small-images {
+  position: absolute;
+  bottom: 150px;
+  right: 250px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 25px 25px;
+  
+
+  width: 265px;
+  
+
+}
+
+.small-images img {
+  width: 120px; 
+  height: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.small-images img:hover {
+  transform: scale(1.05);
+}

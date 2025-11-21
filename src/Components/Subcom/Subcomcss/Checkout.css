@@ -1,0 +1,47 @@
+.checkout-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.checkout-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.place-order-btn {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  font-size: 16px;
+  background-color: #ff3399;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.payment-options {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.cod-option {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
